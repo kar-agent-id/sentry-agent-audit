@@ -1,0 +1,32 @@
+{
+  "broken": {
+    "runs": 20,
+    "latency_ms_median": 145,
+    "turns_median": 22,
+    "tool_calls_median": 16,
+    "tool_errors_median": 15,
+    "input_tokens_median": 14380,
+    "total_tokens_median": 15700,
+    "failures_reported_median": 0,
+    "recommendation": {
+      "id": "b1",
+      "title": "Write a Rego policy module",
+      "ev": 16.25
+    }
+  },
+  "fixed": {
+    "runs": 20,
+    "latency_ms_median": 224,
+    "turns_median": 8,
+    "tool_calls_median": 8,
+    "tool_errors_median": 3,
+    "input_tokens_median": 381,
+    "total_tokens_median": 861,
+    "failures_reported_median": 3,
+    "recommendation": {
+      "id": "b1",
+      "title": "Write a Rego policy module",
+      "ev": 16.25
+    }
+  }
+}
